@@ -1,0 +1,12 @@
+{
+  "name": "Sunny Meadow",
+  "start_url": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen"],
+  "background_color": "#3e9ade",
+  "theme_color": "#3e9ade",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-android.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
